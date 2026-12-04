@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maison Sentenac | French fruit eaux-de-vie from the Pyrenees</title>
+<meta name="description" content="Maison Sentenac, Distillery of the Couserans in Montesquieu-Avantès (Ariège, French Pyrenees). Eaux-de-vie of Williams pear, greengage plum, apricot, raspberry and bilberry.">
+<link rel="canonical" href="https://maisonsentenac.com/en/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://maisonsentenac.com/en/">
+<meta property="og:title" content="Maison Sentenac | French fruit eaux-de-vie">
+<meta property="og:description" content="Fruit from the South-West of France, distilled in the Couserans. Sentenac, Distillery of the Couserans.">
+<meta property="og:site_name" content="Maison Sentenac">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:image" content="https://maisonsentenac.com/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maison Sentenac, fruit eaux-de-vie">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="shortcut icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" hreflang="fr" href="https://maisonsentenac.com/">
+<link rel="alternate" hreflang="en" href="https://maisonsentenac.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://maisonsentenac.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light;
+    --paper:#F1ECE3; --panel:#FBFAF6; --ink:#26231D; --ink2:#575045; --muted:#9A9078;
+    --gold:#A6842F; --gold-soft:#B9983F;
+    --line:rgba(38,35,29,.16); --line-soft:rgba(38,35,29,.1);
+    --serif:"EB Garamond", Georgia, "Times New Roman", serif;
+    --sans:"Jost", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    --script:"Pinyon Script", cursive;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  html,body{margin:0;}
+  body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-weight:400;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none;}
+  svg{display:block;}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 48px;}
+
+  .top{position:absolute;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:30px 44px;}
+  .top .tag{font-family:var(--sans);font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);}
+  .top .lang a{font-family:var(--sans);font-size:11px;letter-spacing:.14em;color:var(--muted);padding:0 3px;}
+  .top .lang a[aria-current]{color:var(--ink);} .top .lang a:hover{color:var(--ink);}
+
+  .hero{text-align:center;padding:118px 28px 86px;}
+  .maison{font-family:var(--script);font-size:clamp(34px,5vw,52px);line-height:1;color:var(--ink);margin:0 0 4px;}
+  .wordmark{font-family:var(--serif);font-weight:500;font-size:clamp(50px,11.5vw,106px);letter-spacing:.16em;text-indent:.16em;line-height:1;text-transform:uppercase;margin:0;}
+  .house{font-family:var(--sans);font-size:clamp(10px,1.3vw,12.5px);letter-spacing:.42em;text-indent:.42em;text-transform:uppercase;color:var(--ink2);margin:16px 0 0;}
+  .descriptor{font-family:var(--sans);font-size:11.5px;letter-spacing:.36em;text-transform:uppercase;color:var(--gold);margin:40px 0 20px;position:relative;}
+  .descriptor::before{content:"";display:block;width:34px;height:1px;background:var(--gold);opacity:.55;margin:0 auto 24px;}
+  .narrative{font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.6vw,28px);line-height:1.4;margin:0 auto;max-width:22ch;color:var(--ink);}
+  .gamme{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 0;margin:36px 0 0;padding:0;}
+  .gamme li{font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);padding:0 17px;position:relative;}
+  .gamme li+li::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:1px;height:10px;background:var(--line);}
+
+  section{padding:30px 0 104px;}
+  h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.2vw,46px);line-height:1.1;margin:0 0 24px;letter-spacing:.01em;}
+  .s-head{text-align:center;margin:0 0 48px;}
+  .s-head .label{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin:0 0 16px;}
+
+  .c-grid{display:grid;gap:40px 60px;align-items:start;}
+  .c-intro p{font-size:18px;color:var(--ink2);margin:0 0 18px;max-width:34ch;}
+  .c-mail{font-family:var(--sans);font-size:14px;letter-spacing:.02em;border-bottom:1px solid var(--gold);color:var(--ink);padding-bottom:2px;}
+  .c-mail:hover{border-color:var(--ink);}
+  .addr{font-family:var(--sans);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:2.1;margin-top:28px;}
+
+  .panel{background:var(--panel);border:1px solid var(--line);padding:40px 38px;}
+  .two{display:grid;gap:0 28px;}
+  .field-row{margin:0 0 24px;}
+  label{display:block;font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:0 0 9px;}
+  input,textarea{width:100%;font-family:var(--sans);font-weight:300;font-size:16px;color:var(--ink);background:#fff;
+    border:1px solid var(--line);border-radius:0;padding:12px 13px;outline:none;transition:border-color .2s;}
+  input::placeholder,textarea::placeholder{color:#B4AC98;}
+  input:focus,textarea:focus{border-color:var(--gold);}
+  textarea{resize:vertical;min-height:104px;line-height:1.5;}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-family:var(--sans);font-weight:300;font-size:12.5px;color:var(--ink2);line-height:1.5;margin:4px 0 26px;}
+  .consent input{width:auto;margin-top:3px;accent-color:var(--gold);border:0;}
+  button{width:100%;font-family:var(--sans);font-weight:500;font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    background:var(--ink);color:#F3EEE3;border:0;border-radius:0;padding:17px;cursor:pointer;transition:background .2s;}
+  button:hover{background:#000;}
+  .form-msg{font-family:var(--serif);font-size:23px;font-style:italic;line-height:1.5;margin:0;padding:22px 0;text-align:center;}
+  .form-msg small{display:block;font-family:var(--sans);font-style:normal;font-size:14px;color:var(--muted);margin-top:10px;}
+  .form-err{font-family:var(--sans);font-size:13px;color:#8A2E1F;margin:14px 0 0;text-align:center;}
+  .form-err a{border-bottom:1px solid currentColor;}
+
+  .story{background:var(--panel);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);}
+  .story-inner{max-width:720px;margin:0 auto;}
+  .story p{font-size:18.5px;line-height:1.75;margin:0 0 18px;color:var(--ink);}
+  .story p a{border-bottom:1px solid var(--line);} .story p a:hover{border-color:var(--ink);}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:48px 0 0;padding-top:34px;border-top:1px solid var(--line);text-align:center;}
+  .facts dt{font-family:var(--serif);font-weight:500;font-size:38px;line-height:1;margin:0 0 8px;color:var(--gold);}
+  .facts dt sup{font-size:.5em;vertical-align:super;}
+  .facts dd{margin:0;font-family:var(--sans);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);line-height:1.5;}
+
+  footer{background:#201D18;color:#CFC6B2;text-align:center;padding:74px 28px 54px;}
+  footer .f-brand{font-family:var(--serif);font-weight:500;font-size:clamp(22px,4vw,30px);letter-spacing:.34em;text-indent:.34em;text-transform:uppercase;color:#F4EFE4;margin:0 0 10px;}
+  footer .f-desc{font-family:var(--sans);font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:#9C8F72;margin:0 0 28px;}
+  footer .f-line{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#CFC6B2;margin:0 0 8px;}
+  footer .f-line a{border-bottom:1px solid rgba(207,198,178,.35);}
+  footer .f-soon{font-family:var(--serif);font-style:italic;font-size:16px;color:#9C8F72;margin-top:22px;}
+  footer .f-legal{font-family:var(--sans);font-size:11px;color:#8E8266;line-height:1.7;margin:28px auto 0;max-width:46ch;}
+  footer .f-legal a{color:#CFC6B2;border-bottom:1px solid rgba(207,198,178,.3);}
+
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .9s cubic-bezier(.2,.6,.2,1),transform .9s cubic-bezier(.2,.6,.2,1);}
+  .reveal.in{opacity:1;transform:none;}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}html{scroll-behavior:auto;}}
+
+  @media (min-width:820px){
+    .c-grid{grid-template-columns:1fr 1.1fr;}
+    .two{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 30px;} .top{padding:24px 26px;}
+    .gamme li{padding:0 12px;} .panel{padding:30px 24px;}
+  }
+</style>
+</head>
+<body>
+  <div class="top">
+    <span class="tag">Couserans · Pyrenees</span>
+    <nav class="lang" aria-label="Language"><a href="../" hreflang="fr" lang="fr">FR</a> <span style="opacity:.5">/</span> <span aria-current="true">EN</span></nav>
+  </div>
+
+  <header class="hero">
+    <p class="maison">Maison</p>
+    <h1 class="wordmark">Sentenac</h1>
+    <p class="house">Distillery of the Couserans</p>
+    <p class="descriptor">Fruit eaux-de-vie</p>
+    <p class="narrative">Fruit, in its fullest expression.</p>
+    <ul class="gamme" aria-label="The range">
+      <li>Williams Pear</li><li>Greengage Plum</li><li>Apricot</li><li>Raspberry</li><li>Bilberry</li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="contact" id="contact" aria-labelledby="t-contact">
+      <div class="wrap">
+        <div class="s-head">
+          <span class="label">Contact</span>
+          <h2 id="t-contact">Let's talk.</h2>
+        </div>
+        <div class="c-grid">
+          <div class="c-intro reveal">
+            <p>Wine merchants, restaurateurs, importers and spirits professionals: we would be delighted to hear from you.</p>
+            <p>For trade enquiries, distribution opportunities or any question about the house and its eaux-de-vie, get in touch.</p>
+            <p><a class="c-mail" href="mailto:contact@maisonsentenac.com">contact@maisonsentenac.com</a></p>
+            <p class="addr">Lieu-dit Sentenac<br>09200 Montesquieu-Avantès<br>Couserans · Ariège · France</p>
+          </div>
+
+          <form id="contact-form" class="panel reveal" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="d8717405-6607-4186-8ee9-e4e28be41533">
+            <input type="hidden" name="subject" value="New enquiry from the Maison Sentenac website">
+            <input type="hidden" name="from_name" value="Maison Sentenac website">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+            <div class="two">
+              <div class="field-row"><label for="name">Name</label><input id="name" type="text" name="Name" autocomplete="name" required></div>
+              <div class="field-row"><label for="biz">Business</label><input id="biz" type="text" name="Business" placeholder="If relevant"></div>
+            </div>
+            <div class="two">
+              <div class="field-row"><label for="email">Email</label><input id="email" type="email" name="email" autocomplete="email" required></div>
+              <div class="field-row"><label for="tel">Phone</label><input id="tel" type="tel" name="Phone" autocomplete="tel" placeholder="To call you back"></div>
+            </div>
+            <div class="field-row"><label for="msg">Message</label><textarea id="msg" name="Message"></textarea></div>
+            <label class="consent"><input type="checkbox" required><span>I agree to be contacted about my enquiry. My details are used for this exchange only.</span></label>
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" aria-labelledby="t-story">
+      <div class="wrap story-inner">
+        <div class="s-head">
+          <span class="label">Our story</span>
+          <h2 id="t-story">A craft handed down, a new house.</h2>
+        </div>
+        <p>Since 1911, four generations of distillers have carried on the same craft in the Couserans: the art of distillation.</p>
+        <p>Vincent, <a href="https://www.distillerie-servat.com">Alain Servat</a>'s great-grandfather, travelled the roads of the Hérault and the Cévennes with his still, distilling grape marc, wine and fruit. Jean-Marie, then Gérard and Alain, followed in his footsteps, passing down the skills and knowledge of distillation from one generation to the next.</p>
+        <p>Today, this story takes a new direction with Maison Sentenac. Alain Servat is passing on his craft to the house, based at the family farm in the hamlet of Sentenac, Montesquieu-Avantès. The eaux-de-vie are distilled there in a historic copper still made by Elbé-Piquemal, a testament to the heritage and tradition of distillation.</p>
+        <dl class="facts">
+          <div><dt>1911</dt><dd>First generation</dd></div>
+          <div><dt>4<sup>th</sup></dt><dd>Generation today</dd></div>
+          <div><dt>Copper</dt><dd>Elbé-Piquemal still</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="f-brand">Sentenac</p>
+    <p class="f-desc">Distillery of the Couserans</p>
+    <p class="f-line">Montesquieu-Avantès · Couserans · Pyrenees</p>
+    <p class="f-line"><a href="mailto:contact@maisonsentenac.com">contact@maisonsentenac.com</a></p>
+    <p class="f-soon">The site is taking shape.</p>
+    <p class="f-legal">Alcohol abuse is dangerous for your health. Please enjoy responsibly. · <a href="../mentions-legales.html">Legal notice (in French)</a></p>
+  </footer>
+
+<script>
+(function(){
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  } else { document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');}); }
+
+  var form=document.getElementById('contact-form');
+  if(!form||!window.fetch) return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=form.querySelector('button');
+    btn.disabled=true; btn.textContent='Sending…';
+    var old=form.querySelector('.form-err'); if(old) old.remove();
+    fetch(form.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)})
+      .then(function(r){return r.json();})
+      .then(function(d){
+        if(!d.success) throw new Error();
+        var m=document.createElement('p'); m.className='form-msg'; m.setAttribute('role','status');
+        m.innerHTML='Thank you — your message is on its way.<small>We\'ll get back to you as soon as we can.</small>';
+        form.replaceWith(m);
+      })
+      .catch(function(){
+        btn.disabled=false; btn.textContent='Send';
+        var err=document.createElement('p'); err.className='form-err'; err.setAttribute('role','alert');
+        err.innerHTML='Something went wrong. Please try again, or email us at <a href="mailto:contact@maisonsentenac.com">contact@maisonsentenac.com</a>.';
+        form.appendChild(err);
+      });
+  });
+})();
+</script>
+</body>
+</html>
